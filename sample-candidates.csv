@@ -1,0 +1,101 @@
+Candidate ID,Candidate Name,Role,Source,Location,Timezone/Shift,Apply Date,Current Stage,Highest Stage Reached,Last Updated Date,Offer Date,Joining Date,Rejection/Drop Reason
+CAND-001,Simran Nair,HR Executive,LinkedIn,Noida,India Day Shift,2026-12-13,Applied,Applied,2026-12-26,,,
+CAND-002,Meera Kulkarni,Customer Success Associate,Company Website,Chennai,US/UK Overlap,2026-11-08,Final Interview,Final Interview,2026-12-22,,,
+CAND-003,Karan Pawar,HR Executive,Job Portal,Chennai,India Day Shift,2026-10-16,Joined,Joined,2026-11-25,2026-11-15,2026-11-24,
+CAND-004,Yash Rao,US IT Recruiter,Referral,Jaipur,US Night Shift,2026-10-19,Offer,Offer,2026-12-19,2026-11-11,,
+CAND-005,Anjali Chauhan,HR Executive,LinkedIn,Dehradun,India Day Shift,2026-11-02,Rejected,Interview,2026-11-24,,,No response after screening
+CAND-006,Diya Tripathi,US IT Recruiter,Job Portal,Indore,US Night Shift,2026-11-17,Rejected,Applied,2026-11-20,,,Notice period too long
+CAND-007,Sahil Iyer,Business Analyst,LinkedIn,Noida,UK Hours,2026-11-24,Rejected,Applied,2026-11-28,,,Salary expectation high
+CAND-008,Meera Tripathi,US IT Recruiter,Company Website,Chandigarh,US Night Shift,2026-11-20,Withdrawn,Screening,2026-11-29,,,Better offer elsewhere
+CAND-009,Priya Khanna,US IT Recruiter,Job Portal,Noida,US Night Shift,2026-11-22,Final Interview,Final Interview,2026-12-25,,,
+CAND-010,Karan Kapoor,US IT Recruiter,Job Portal,Ahmedabad,US Night Shift,2026-11-23,Screening,Screening,2026-12-19,,,
+CAND-011,Simran Sharma,HR Executive,Job Portal,Mohali,India Day Shift,2026-12-06,Rejected,Final Interview,2026-12-24,,,Communication skills
+CAND-012,Manish Rana,Business Analyst,Company Website,Kolkata,UK Hours,2026-10-27,Interview,Interview,2026-12-17,,,
+CAND-013,Shreya Khanna,Business Analyst,Referral,Chennai,UK Hours,2026-10-29,Final Interview,Final Interview,2026-12-18,,,
+CAND-014,Ritu Chaturvedi,HR Executive,Company Website,Lucknow,India Day Shift,2026-11-08,Joined,Joined,2026-12-19,2026-12-05,2026-12-23,
+CAND-015,Aisha Bansal,Business Analyst,LinkedIn,Noida,UK Hours,2026-11-12,Interview,Interview,2026-12-24,,,
+CAND-016,Amit Bose,HR Executive,Referral,Dehradun,India Day Shift,2026-11-07,Final Interview,Final Interview,2026-12-19,,,
+CAND-017,Priya Rana,Customer Success Associate,Referral,Dehradun,US/UK Overlap,2026-11-14,Rejected,Screening,2026-11-23,,,Salary expectation high
+CAND-018,Anjali Joshi,HR Executive,LinkedIn,Lucknow,India Day Shift,2026-11-01,Rejected,Final Interview,2026-11-28,,,Notice period too long
+CAND-019,Ritu Nair,Business Analyst,Job Portal,Mohali,UK Hours,2026-11-01,Offer,Offer,2026-12-21,2026-11-21,,
+CAND-020,Akash Tripathi,Customer Success Associate,LinkedIn,Hyderabad,US/UK Overlap,2026-11-06,Joined,Joined,2026-12-08,2026-12-05,2026-12-26,
+CAND-021,Vikram Nair,HR Executive,LinkedIn,Indore,India Day Shift,2026-12-02,Applied,Applied,2026-12-18,,,
+CAND-022,Harsh Mishra,Customer Success Associate,Referral,Bengaluru,US/UK Overlap,2026-10-17,Joined,Joined,2026-11-23,2026-11-17,2026-12-02,
+CAND-023,Harsh Patel,Customer Success Associate,LinkedIn,Delhi,US/UK Overlap,2026-10-07,Joined,Joined,2026-11-08,2026-10-25,2026-11-10,
+CAND-024,Ananya Arora,US IT Recruiter,Referral,Hyderabad,US Night Shift,2026-10-24,Offer,Offer,2026-12-12,2026-11-14,,
+CAND-025,Meera Bhatt,Customer Success Associate,Job Portal,Ahmedabad,US/UK Overlap,2026-12-02,Interview,Interview,2026-12-22,,,
+CAND-026,Neha Shah,US IT Recruiter,Job Portal,Dehradun,US Night Shift,2026-11-02,Interview,Interview,2026-12-12,,,
+CAND-027,Harsh Gupta,US IT Recruiter,LinkedIn,Indore,US Night Shift,2026-12-07,Applied,Applied,2026-12-22,,,
+CAND-028,Manish Kulkarni,HR Executive,LinkedIn,Indore,India Day Shift,2026-12-01,Withdrawn,Screening,2026-12-11,,,Personal reasons
+CAND-029,Aarav Singh,Customer Success Associate,Referral,Hyderabad,US/UK Overlap,2026-12-11,Applied,Applied,2026-12-22,,,
+CAND-030,Anjali Tripathi,US IT Recruiter,Company Website,Kolkata,US Night Shift,2026-11-17,Rejected,Applied,2026-11-23,,,Communication skills
+CAND-031,Aditya Srivastava,Customer Success Associate,LinkedIn,Faridabad,US/UK Overlap,2026-10-25,Rejected,Interview,2026-11-07,,,No response after screening
+CAND-032,Riya Shah,Customer Success Associate,LinkedIn,Indore,US/UK Overlap,2026-10-30,Interview,Interview,2026-12-20,,,
+CAND-033,Manish Nair,US IT Recruiter,LinkedIn,Hyderabad,US Night Shift,2026-10-25,Rejected,Offer,2026-11-24,2026-11-24,,No response after screening
+CAND-034,Rajat Bhatt,Business Analyst,Job Portal,Kolkata,UK Hours,2026-11-29,Screening,Screening,2026-12-25,,,
+CAND-035,Anjali Tiwari,Business Analyst,LinkedIn,Chennai,UK Hours,2026-11-06,Withdrawn,Applied,2026-11-08,,,Better offer elsewhere
+CAND-036,Pallavi Joshi,US IT Recruiter,LinkedIn,Bengaluru,US Night Shift,2026-11-06,Joined,Joined,2026-12-08,2026-12-08,2026-12-29,
+CAND-037,Shreya Srivastava,Business Analyst,LinkedIn,Pune,UK Hours,2026-12-02,Interview,Interview,2026-12-26,,,
+CAND-038,Pooja Bose,Customer Success Associate,Company Website,Delhi,US/UK Overlap,2026-11-08,Offer,Offer,2026-12-26,2026-12-13,,
+CAND-039,Kajal Bose,US IT Recruiter,Company Website,Kolkata,US Night Shift,2026-12-11,Screening,Screening,2026-12-22,,,
+CAND-040,Simran Iyer,US IT Recruiter,Referral,Pune,US Night Shift,2026-11-27,Screening,Screening,2026-12-22,,,
+CAND-041,Neha Gupta,HR Executive,Referral,Ahmedabad,India Day Shift,2026-11-05,Withdrawn,Screening,2026-11-16,,,No response
+CAND-042,Akash Choudhary,HR Executive,LinkedIn,Delhi,India Day Shift,2026-12-09,Screening,Screening,2026-12-22,,,
+CAND-043,Aarav Nair,HR Executive,LinkedIn,Delhi,India Day Shift,2026-12-19,Applied,Applied,2026-12-26,,,
+CAND-044,Divya Kulkarni,HR Executive,LinkedIn,Bengaluru,India Day Shift,2026-11-09,Rejected,Applied,2026-11-15,,,Skill mismatch
+CAND-045,Tanvi Mishra,HR Executive,LinkedIn,Delhi,India Day Shift,2026-11-02,Rejected,Interview,2026-11-14,,,Skill mismatch
+CAND-046,Arjun Pawar,Customer Success Associate,LinkedIn,Pune,US/UK Overlap,2026-10-27,Rejected,Interview,2026-11-11,,,Location mismatch
+CAND-047,Rohan Bhatt,Business Analyst,LinkedIn,Pune,UK Hours,2026-11-23,Offer,Offer,2026-12-26,2026-12-13,,
+CAND-048,Simran Tripathi,Business Analyst,Referral,Gurugram,UK Hours,2026-11-27,Screening,Screening,2026-12-26,,,
+CAND-049,Shreya Malik,Customer Success Associate,Company Website,Hyderabad,US/UK Overlap,2026-12-04,Applied,Applied,2026-12-20,,,
+CAND-050,Diya Bhatt,US IT Recruiter,Job Portal,Pune,US Night Shift,2026-12-17,Applied,Applied,2026-12-23,,,
+CAND-051,Aarav Pawar,Business Analyst,Job Portal,Bengaluru,UK Hours,2026-12-14,Applied,Applied,2026-12-26,,,
+CAND-052,Pallavi Khanna,US IT Recruiter,LinkedIn,Indore,US Night Shift,2026-12-18,Applied,Applied,2026-12-23,,,
+CAND-053,Mohit Khanna,US IT Recruiter,Job Portal,Chennai,US Night Shift,2026-12-01,Applied,Applied,2026-12-15,,,
+CAND-054,Rajat Reddy,HR Executive,Job Portal,Gurugram,India Day Shift,2026-11-25,Screening,Screening,2026-12-12,,,
+CAND-055,Neha Desai,Business Analyst,LinkedIn,Jaipur,UK Hours,2026-10-24,Interview,Interview,2026-12-20,,,
+CAND-056,Harsh Tiwari,Customer Success Associate,Referral,Jaipur,US/UK Overlap,2026-11-26,Rejected,Final Interview,2026-12-23,,,Communication skills
+CAND-057,Neha Bose,Customer Success Associate,Job Portal,Bengaluru,US/UK Overlap,2026-11-23,Rejected,Screening,2026-12-02,,,Salary expectation high
+CAND-058,Sahil Singh,HR Executive,LinkedIn,Kolkata,India Day Shift,2026-12-11,Screening,Screening,2026-12-23,,,
+CAND-059,Deepak Arora,HR Executive,Job Portal,Ahmedabad,India Day Shift,2026-11-20,Withdrawn,Interview,2026-12-03,,,Personal reasons
+CAND-060,Pooja Singh,US IT Recruiter,Company Website,Delhi,US Night Shift,2026-12-07,Applied,Applied,2026-12-26,,,
+CAND-061,Naina Mishra,US IT Recruiter,LinkedIn,Bengaluru,US Night Shift,2026-11-06,Interview,Interview,2026-12-25,,,
+CAND-062,Divya Mehta,HR Executive,Company Website,Delhi,India Day Shift,2026-12-07,Interview,Interview,2026-12-24,,,
+CAND-063,Ritu Rao,HR Executive,Referral,Faridabad,India Day Shift,2026-12-08,Applied,Applied,2026-12-24,,,
+CAND-064,Gaurav Dubey,Business Analyst,Referral,Hyderabad,UK Hours,2026-10-21,Joined,Joined,2026-12-06,2026-11-14,2026-11-23,
+CAND-065,Ritu Bhatt,HR Executive,LinkedIn,Jaipur,India Day Shift,2026-11-25,Screening,Screening,2026-12-14,,,
+CAND-066,Ishita Nair,US IT Recruiter,LinkedIn,Noida,US Night Shift,2026-10-28,Final Interview,Final Interview,2026-12-12,,,
+CAND-067,Shreya Mishra,Customer Success Associate,Job Portal,Kolkata,US/UK Overlap,2026-12-08,Applied,Applied,2026-12-22,,,
+CAND-068,Neha Pandey,Customer Success Associate,Company Website,Gurugram,US/UK Overlap,2026-11-14,Withdrawn,Final Interview,2026-12-12,,,No response
+CAND-069,Kavya Bhatt,Customer Success Associate,LinkedIn,Chandigarh,US/UK Overlap,2026-12-10,Applied,Applied,2026-12-26,,,
+CAND-070,Kabir Reddy,Customer Success Associate,Referral,Kolkata,US/UK Overlap,2026-10-16,Rejected,Offer,2026-11-22,2026-11-03,,Skill mismatch
+CAND-071,Naina Roy,Customer Success Associate,Job Portal,Faridabad,US/UK Overlap,2026-11-21,Interview,Interview,2026-12-25,,,
+CAND-072,Naina Agarwal,Customer Success Associate,Referral,Delhi,US/UK Overlap,2026-12-05,Interview,Interview,2026-12-22,,,
+CAND-073,Kavya Shinde,US IT Recruiter,LinkedIn,Hyderabad,US Night Shift,2026-12-05,Screening,Screening,2026-12-21,,,
+CAND-074,Tanvi Das,US IT Recruiter,Referral,Delhi,US Night Shift,2026-11-23,Rejected,Applied,2026-11-28,,,Notice period too long
+CAND-075,Tanvi Chaturvedi,Business Analyst,LinkedIn,Bengaluru,UK Hours,2026-11-30,Screening,Screening,2026-12-21,,,
+CAND-076,Vikram Chauhan,US IT Recruiter,Job Portal,Ahmedabad,US Night Shift,2026-10-27,Rejected,Interview,2026-11-12,,,Communication skills
+CAND-077,Ishita Desai,US IT Recruiter,Company Website,Mohali,US Night Shift,2026-10-18,Joined,Joined,2026-12-03,2026-11-11,2026-12-02,
+CAND-078,Aditya Tiwari,US IT Recruiter,LinkedIn,Faridabad,US Night Shift,2026-12-19,Applied,Applied,2026-12-25,,,
+CAND-079,Aarav Patel,US IT Recruiter,Job Portal,Hyderabad,US Night Shift,2026-12-06,Applied,Applied,2026-12-19,,,
+CAND-080,Riya Mishra,Customer Success Associate,Job Portal,Kolkata,US/UK Overlap,2026-12-02,Rejected,Interview,2026-12-17,,,Shift timing not suitable
+CAND-081,Aisha Das,HR Executive,LinkedIn,Gurugram,India Day Shift,2026-11-09,Final Interview,Final Interview,2026-12-21,,,
+CAND-082,Kabir Rana,HR Executive,Job Portal,Pune,India Day Shift,2026-12-11,Applied,Applied,2026-12-25,,,
+CAND-083,Amit Saxena,US IT Recruiter,Company Website,Kolkata,US Night Shift,2026-12-08,Screening,Screening,2026-12-26,,,
+CAND-084,Ananya Iyer,Customer Success Associate,Referral,Dehradun,US/UK Overlap,2026-10-31,Withdrawn,Screening,2026-11-10,,,Personal reasons
+CAND-085,Priya Nair,Business Analyst,Company Website,Chandigarh,UK Hours,2026-11-22,Rejected,Final Interview,2026-12-15,,,Shift timing not suitable
+CAND-086,Sahil Rana,US IT Recruiter,LinkedIn,Gurugram,US Night Shift,2026-11-08,Withdrawn,Applied,2026-11-11,,,Shift timing not suitable
+CAND-087,Rahul Desai,Business Analyst,Job Portal,Chandigarh,UK Hours,2026-11-25,Screening,Screening,2026-12-20,,,
+CAND-088,Priya Gupta,Business Analyst,Referral,Pune,UK Hours,2026-10-28,Joined,Joined,2026-11-28,2026-11-16,2026-12-04,
+CAND-089,Harsh Kapoor,Customer Success Associate,LinkedIn,Mohali,US/UK Overlap,2026-12-09,Rejected,Screening,2026-12-21,,,Salary expectation high
+CAND-090,Naina Das,US IT Recruiter,Referral,Gurugram,US Night Shift,2026-11-14,Interview,Interview,2026-12-23,,,
+CAND-091,Divya Rao,HR Executive,LinkedIn,Gurugram,India Day Shift,2026-12-02,Applied,Applied,2026-12-14,,,
+CAND-092,Vikram Tripathi,Customer Success Associate,Job Portal,Chandigarh,US/UK Overlap,2026-10-27,Rejected,Screening,2026-11-09,,,Shift timing not suitable
+CAND-093,Varun Rao,Business Analyst,LinkedIn,Chennai,UK Hours,2026-12-06,Screening,Screening,2026-12-22,,,
+CAND-094,Akash Pandey,Business Analyst,LinkedIn,Noida,UK Hours,2026-11-08,Offer,Offer,2026-12-22,2026-12-06,,
+CAND-095,Aditya Pandey,US IT Recruiter,LinkedIn,Gurugram,US Night Shift,2026-11-14,Rejected,Applied,2026-11-18,,,Skill mismatch
+CAND-096,Kavya Shah,HR Executive,Referral,Faridabad,India Day Shift,2026-10-09,Joined,Joined,2026-11-13,2026-11-13,2026-12-04,
+CAND-097,Riya Bhatt,US IT Recruiter,Job Portal,Jaipur,US Night Shift,2026-11-05,Rejected,Interview,2026-11-18,,,Salary expectation high
+CAND-098,Aarav Malik,HR Executive,LinkedIn,Dehradun,India Day Shift,2026-11-07,Final Interview,Final Interview,2026-12-22,,,
+CAND-099,Vikram Bhatt,Business Analyst,Job Portal,Pune,UK Hours,2026-11-26,Rejected,Interview,2026-12-06,,,Location mismatch
+CAND-100,Ananya Tiwari,Customer Success Associate,Company Website,Noida,US/UK Overlap,2026-12-09,Final Interview,Final Interview,2026-12-24,,,
